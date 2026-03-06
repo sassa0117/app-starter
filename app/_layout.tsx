@@ -6,6 +6,8 @@ import { runMigrations } from "@/db/migrations";
 import { seedData } from "@/db/seed";
 import { useSettingsStore } from "@/store/useSettingsStore";
 
+export { ErrorBoundary } from "expo-router";
+
 SplashScreen.preventAutoHideAsync();
 
 export default function RootLayout() {
@@ -35,7 +37,10 @@ export default function RootLayout() {
           headerShown: false,
           contentStyle: { backgroundColor: theme.bg.primary },
         }}
-      />
+      >
+        <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="+not-found" />
+      </Stack>
     </>
   );
 }
