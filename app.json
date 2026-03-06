@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "app-starter",
+    "slug": "app-starter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "appstarter",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#EAF4FB"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.sassa0117.appstarter",
+      "adaptiveIcon": {
+        "backgroundColor": "#EAF4FB"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "theme": "pastel-sky",
+      "router": {},
+      "eas": {
+        "projectId": "YOUR_PROJECT_ID"
+      }
+    },
+    "owner": "sassa0117"
+  }
+}
